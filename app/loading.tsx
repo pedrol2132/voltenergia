@@ -1,0 +1,1 @@
+export default function Loading() { return <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#124d2d', color: '#c9f266', fontFamily: 'sans-serif', letterSpacing: '0.2em', fontWeight: 700 }}>VOLT</div>; }
